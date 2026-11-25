@@ -1,0 +1,14 @@
+services:                 
+  victim:                 
+    build: ./victims      
+    hostname: victim
+    ports:
+      - "2222:22"         
+      - "8080:80"         
+    networks:
+      - wazuh           
+
+networks:                
+  wazuh:
+    external: true       
+    name: single-node_default
