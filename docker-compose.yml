@@ -7,7 +7,11 @@ services:
       - "8080:80"         
     networks:
       - wazuh           
-
+  attacker:
+    build: ./attacker
+    hostname: attacker
+    networks:
+      - wazuh 
 networks:                
   wazuh:
     external: true       
