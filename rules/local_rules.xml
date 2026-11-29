@@ -6,3 +6,13 @@
     <mitre><id>T1552.001</id></mitre>
   </rule>
 </group>
+
+<group name="local,syslog,sshd,">
+  <rule id="100002" level="12" frequency="2" timeframe="300">
+    <if_sid>5715</if_sid>                   
+    <if_matched_sid>5760</if_matched_sid>   
+    <same_source_ip/>                       
+    <description>Успешный вход после серии неудачных попыток с того же IP (возможный взлом)</description>
+    <mitre><id>T1078</id></mitre>
+  </rule>
+</group>
