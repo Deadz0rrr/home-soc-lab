@@ -1,0 +1,8 @@
+<group name="local,web,">
+  <rule id="100001" level="12">
+    <if_sid>31108</if_sid>
+    <url>.env</url>
+    <description>Возможная утечка секрета: отдан $(url) с кодом 200</description>
+    <mitre><id>T1552.001</id></mitre>
+  </rule>
+</group>
